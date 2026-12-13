@@ -1,0 +1,194 @@
+1
+00:00:00,220 --> 00:00:04,461
+Talent Market Scout turns a hiring request
+into a market brief. I'll show
+
+2
+00:00:04,461 --> 00:00:08,759
+how the graph handles an ambiguous
+request, then compare the demo with two
+
+3
+00:00:08,759 --> 00:00:10,822
+saved searches from the Adzuna API.
+
+4
+00:00:11,553 --> 00:00:15,954
+The typed graph state keeps the original
+request, parsed intent, search
+
+5
+00:00:15,954 --> 00:00:20,233
+plan, and evidence together. Two decisions
+drive the workflow. Is the
+
+6
+00:00:20,233 --> 00:00:24,695
+request specific enough? And have we
+collected enough relevant postings?
+
+7
+00:00:25,387 --> 00:00:29,826
+Here I'm using synthetic jobs to make the
+demo repeatable. I'll turn off
+
+8
+00:00:29,826 --> 00:00:34,022
+saved preferences and enter Engineer,
+Texas. The graph pauses before
+
+9
+00:00:34,022 --> 00:00:38,522
+spending a single search request. Both the
+discipline and the hiring area
+
+10
+00:00:38,522 --> 00:00:39,008
+matter.
+
+11
+00:00:39,720 --> 00:00:44,184
+I'll choose Backend Engineer and Austin.
+If I leave the location entirely
+
+12
+00:00:44,184 --> 00:00:48,528
+unspecified, the agent can stop without
+searching. That avoids silently
+
+13
+00:00:48,528 --> 00:00:50,337
+choosing a different country.
+
+14
+00:00:51,053 --> 00:00:55,413
+In the code, interrupt pauses the graph at
+a checkpoint. The runner checks
+
+15
+00:00:55,413 --> 00:00:59,830
+the same thread for a pending
+interruption. Command passes the answers
+back
+
+16
+00:00:59,830 --> 00:01:02,446
+into the graph, where validation runs
+again.
+
+17
+00:01:03,137 --> 00:01:08,083
+For live searches, the language model
+calls a bound job search tool. The
+
+18
+00:01:08,083 --> 00:01:13,232
+plan limits the location, titles and
+dates. Each network attempt, including
+
+19
+00:01:13,232 --> 00:01:17,703
+a retry, reserves a slot under a lock.
+Cached results save calls.
+
+20
+00:01:18,387 --> 00:01:22,632
+Here the demo returns ten distinct
+listings. That's below the target of
+
+21
+00:01:22,632 --> 00:01:26,701
+fifteen. The graph allowed two broader
+searches. It keeps nearby and
+
+22
+00:01:26,701 --> 00:01:30,829
+regional comparisons separate so they
+don't inflate the Austin count.
+
+23
+00:01:31,553 --> 00:01:35,885
+LangGraph Send distributes batches to
+workers. For long descriptions,
+
+24
+00:01:35,885 --> 00:01:40,463
+smaller batches protect the model's
+context window. The merge checks that
+
+25
+00:01:40,463 --> 00:01:45,042
+every accepted posting was analyzed
+exactly once. A synthetic test covers
+
+26
+00:01:45,042 --> 00:01:46,774
+two hundred and fifty jobs.
+
+27
+00:01:47,470 --> 00:01:53,080
+The bars count distinct postings. Python
+merges skill aliases, like Postgres
+
+28
+00:01:53,080 --> 00:01:58,544
+and PostgreSQL. For pay, each bar spans
+the middle fifty percent. The dots
+
+29
+00:01:58,544 --> 00:02:03,206
+mark medians. Estimated pay is excluded
+from advertised ranges.
+
+30
+00:02:03,887 --> 00:02:08,192
+Each finding carries a confidence label
+and supporting references. The graph
+
+31
+00:02:08,192 --> 00:02:12,441
+checks source identifiers and links before
+exporting the report. A reviewer
+
+32
+00:02:12,441 --> 00:02:16,298
+can download the same brief as structured
+JSON or readable Markdown.
+
+33
+00:02:17,053 --> 00:02:21,979
+These are the real saved results. The
+Bangalore request needed no questions.
+
+34
+00:02:21,979 --> 00:02:26,777
+Fifty jobs matched, but only four full
+time pay ranges were comparable. In
+
+35
+00:02:26,777 --> 00:02:31,575
+Austin, just three of eight matched
+listings had usable pay. Both outlooks
+
+36
+00:02:31,575 --> 00:02:32,855
+remain provisional.
+
+37
+00:02:33,553 --> 00:02:38,028
+The biggest limitation is incomplete
+evidence. The source shortened all
+
+38
+00:02:38,028 --> 00:02:42,441
+fifty eight descriptions. Some skills
+describe the team. Others may be
+
+39
+00:02:42,441 --> 00:02:46,791
+missing altogether. Next, I'd compare the
+extracted skills with human
+
+40
+00:02:46,791 --> 00:02:48,345
+reviews of full adverts.
