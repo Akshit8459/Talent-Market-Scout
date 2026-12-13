@@ -1,0 +1,556 @@
+{
+  "role": "Backend Engineer",
+  "location": "Austin",
+  "summary": "Synthetic example. The search identified 10 unique relevant postings for Backend Engineer in Austin. 3 were posted in the last seven days and 10 disclosed usable full-time pay.",
+  "total_postings": 10,
+  "recent_postings_7d": 3,
+  "top_employers": [
+    {
+      "employer": "Aster Data",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bac-0015"
+      ]
+    },
+    {
+      "employer": "BluePeak Systems",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bac-0001"
+      ]
+    },
+    {
+      "employer": "Cloudline Labs",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bac-0064"
+      ]
+    },
+    {
+      "employer": "Meridian Digital",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bac-0043"
+      ]
+    },
+    {
+      "employer": "Nimbus Solutions",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bac-0057"
+      ]
+    },
+    {
+      "employer": "Northstar Analytics",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bac-0050"
+      ]
+    },
+    {
+      "employer": "Orion Intelligence",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bac-0029"
+      ]
+    },
+    {
+      "employer": "Pioneer Consulting",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bac-0036"
+      ]
+    },
+    {
+      "employer": "Summit Software",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bac-0008"
+      ]
+    },
+    {
+      "employer": "Vertex Technologies",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bac-0022"
+      ]
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "period": "annual",
+    "methodology_note": "P25/P50/P75 are calculated separately over annual advertised salary minimums, midpoints and maximums. Only normalized full-time postings are included. Contractor postings are counted separately. Disclosure includes any explicit positive pay bound, including contracts. Both percentages use all unique relevant postings as the denominator.",
+    "annual_hours_assumption": 2080,
+    "fx_sources": [
+      "ECB euro reference rates"
+    ],
+    "fx_conversion_date_range": "2026-12-11 to 2026-12-11",
+    "min_salary_distribution": {
+      "p25": 70000.0,
+      "median": 77500.0,
+      "p75": 88750.0
+    },
+    "max_salary_distribution": {
+      "p25": 108000.0,
+      "median": 120000.0,
+      "p75": 138000.0
+    },
+    "midpoint_distribution": {
+      "p25": 89000.0,
+      "median": 98750.0,
+      "p75": 113375.0
+    },
+    "usable_full_time_count": 10,
+    "usable_full_time_pct": 100.0,
+    "advertised_posting_ids": [
+      "offline-bac-0001",
+      "offline-bac-0008",
+      "offline-bac-0015",
+      "offline-bac-0022",
+      "offline-bac-0029",
+      "offline-bac-0036",
+      "offline-bac-0043",
+      "offline-bac-0050",
+      "offline-bac-0057",
+      "offline-bac-0064"
+    ],
+    "midpoint_median": 98750.0,
+    "disclosed_count": 10,
+    "excluded_count": 0,
+    "contractor_postings_separated": 0,
+    "total_postings": 10,
+    "disclosure_pct": 100.0,
+    "supporting_posting_ids": [
+      "offline-bac-0001",
+      "offline-bac-0008",
+      "offline-bac-0015",
+      "offline-bac-0022",
+      "offline-bac-0029",
+      "offline-bac-0036",
+      "offline-bac-0043",
+      "offline-bac-0050",
+      "offline-bac-0057",
+      "offline-bac-0064"
+    ]
+  },
+  "top_skills": [
+    {
+      "skill": "Microservices",
+      "posting_count": 7,
+      "frequency_pct": 70.0,
+      "supporting_posting_ids": [
+        "offline-bac-0001",
+        "offline-bac-0022",
+        "offline-bac-0029",
+        "offline-bac-0043",
+        "offline-bac-0050",
+        "offline-bac-0057",
+        "offline-bac-0064"
+      ]
+    },
+    {
+      "skill": "Kubernetes",
+      "posting_count": 6,
+      "frequency_pct": 60.0,
+      "supporting_posting_ids": [
+        "offline-bac-0001",
+        "offline-bac-0015",
+        "offline-bac-0022",
+        "offline-bac-0029",
+        "offline-bac-0036",
+        "offline-bac-0064"
+      ]
+    },
+    {
+      "skill": "PostgreSQL",
+      "posting_count": 6,
+      "frequency_pct": 60.0,
+      "supporting_posting_ids": [
+        "offline-bac-0008",
+        "offline-bac-0022",
+        "offline-bac-0043",
+        "offline-bac-0050",
+        "offline-bac-0057",
+        "offline-bac-0064"
+      ]
+    },
+    {
+      "skill": "System Design",
+      "posting_count": 6,
+      "frequency_pct": 60.0,
+      "supporting_posting_ids": [
+        "offline-bac-0008",
+        "offline-bac-0015",
+        "offline-bac-0022",
+        "offline-bac-0029",
+        "offline-bac-0050",
+        "offline-bac-0064"
+      ]
+    },
+    {
+      "skill": "AWS",
+      "posting_count": 5,
+      "frequency_pct": 50.0,
+      "supporting_posting_ids": [
+        "offline-bac-0001",
+        "offline-bac-0015",
+        "offline-bac-0043",
+        "offline-bac-0050",
+        "offline-bac-0057"
+      ]
+    },
+    {
+      "skill": "Docker",
+      "posting_count": 5,
+      "frequency_pct": 50.0,
+      "supporting_posting_ids": [
+        "offline-bac-0008",
+        "offline-bac-0015",
+        "offline-bac-0036",
+        "offline-bac-0050",
+        "offline-bac-0057"
+      ]
+    },
+    {
+      "skill": "Python",
+      "posting_count": 5,
+      "frequency_pct": 50.0,
+      "supporting_posting_ids": [
+        "offline-bac-0008",
+        "offline-bac-0015",
+        "offline-bac-0029",
+        "offline-bac-0036",
+        "offline-bac-0057"
+      ]
+    },
+    {
+      "skill": "REST APIs",
+      "posting_count": 5,
+      "frequency_pct": 50.0,
+      "supporting_posting_ids": [
+        "offline-bac-0001",
+        "offline-bac-0029",
+        "offline-bac-0036",
+        "offline-bac-0043",
+        "offline-bac-0064"
+      ]
+    },
+    {
+      "skill": "Java",
+      "posting_count": 3,
+      "frequency_pct": 30.0,
+      "supporting_posting_ids": [
+        "offline-bac-0001",
+        "offline-bac-0008",
+        "offline-bac-0022"
+      ]
+    },
+    {
+      "skill": "C++",
+      "posting_count": 2,
+      "frequency_pct": 20.0,
+      "supporting_posting_ids": [
+        "offline-bac-0036",
+        "offline-bac-0043"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "claim": "The search identified 10 unique relevant job postings in the collected market sample.",
+      "confidence": "Medium",
+      "supporting_posting_count": 10,
+      "evidence": [
+        {
+          "posting_id": "offline-bac-0001",
+          "url": "https://example.com/jobs/offline-0001",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.805651Z"
+        },
+        {
+          "posting_id": "offline-bac-0008",
+          "url": "https://example.com/jobs/offline-0008",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.807098Z"
+        },
+        {
+          "posting_id": "offline-bac-0015",
+          "url": "https://example.com/jobs/offline-0015",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.808444Z"
+        },
+        {
+          "posting_id": "offline-bac-0022",
+          "url": "https://example.com/jobs/offline-0022",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.809843Z"
+        },
+        {
+          "posting_id": "offline-bac-0029",
+          "url": "https://example.com/jobs/offline-0029",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.811258Z"
+        }
+      ],
+      "caveat": "This is a collected job-posting sample, not a complete census of hiring demand."
+    },
+    {
+      "claim": "10 of 10 postings supplied comparable full-time pay. The median annual midpoint was USD 98,750.",
+      "confidence": "Medium",
+      "supporting_posting_count": 10,
+      "evidence": [
+        {
+          "posting_id": "offline-bac-0001",
+          "url": "https://example.com/jobs/offline-0001",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.805651Z"
+        },
+        {
+          "posting_id": "offline-bac-0008",
+          "url": "https://example.com/jobs/offline-0008",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.807098Z"
+        },
+        {
+          "posting_id": "offline-bac-0015",
+          "url": "https://example.com/jobs/offline-0015",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.808444Z"
+        },
+        {
+          "posting_id": "offline-bac-0022",
+          "url": "https://example.com/jobs/offline-0022",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.809843Z"
+        },
+        {
+          "posting_id": "offline-bac-0029",
+          "url": "https://example.com/jobs/offline-0029",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.811258Z"
+        }
+      ],
+      "caveat": "Employers that publish pay may differ from those that omit it."
+    },
+    {
+      "claim": "Microservices appears in 7 of 10 relevant postings.",
+      "confidence": "Low",
+      "supporting_posting_count": 7,
+      "evidence": [
+        {
+          "posting_id": "offline-bac-0001",
+          "url": "https://example.com/jobs/offline-0001",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.805651Z"
+        },
+        {
+          "posting_id": "offline-bac-0022",
+          "url": "https://example.com/jobs/offline-0022",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.809843Z"
+        },
+        {
+          "posting_id": "offline-bac-0029",
+          "url": "https://example.com/jobs/offline-0029",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.811258Z"
+        },
+        {
+          "posting_id": "offline-bac-0043",
+          "url": "https://example.com/jobs/offline-0043",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.814189Z"
+        },
+        {
+          "posting_id": "offline-bac-0050",
+          "url": "https://example.com/jobs/offline-0050",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.815555Z"
+        }
+      ],
+      "caveat": "A skill mention may describe a preference or the wider team."
+    },
+    {
+      "claim": "Kubernetes appears in 6 of 10 relevant postings.",
+      "confidence": "Low",
+      "supporting_posting_count": 6,
+      "evidence": [
+        {
+          "posting_id": "offline-bac-0001",
+          "url": "https://example.com/jobs/offline-0001",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.805651Z"
+        },
+        {
+          "posting_id": "offline-bac-0015",
+          "url": "https://example.com/jobs/offline-0015",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.808444Z"
+        },
+        {
+          "posting_id": "offline-bac-0022",
+          "url": "https://example.com/jobs/offline-0022",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.809843Z"
+        },
+        {
+          "posting_id": "offline-bac-0029",
+          "url": "https://example.com/jobs/offline-0029",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.811258Z"
+        },
+        {
+          "posting_id": "offline-bac-0036",
+          "url": "https://example.com/jobs/offline-0036",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.812831Z"
+        }
+      ],
+      "caveat": "A skill mention may describe a preference or the wider team."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Backend Engineer",
+    "suggested_salary_band": "USD 77,500 to 120,000 annually (median advertised bounds)",
+    "recommended_skills": [
+      "Microservices",
+      "Kubernetes",
+      "PostgreSQL",
+      "System Design",
+      "AWS"
+    ],
+    "rationale": "Recommendations are based on the skills observed in the analyzed postings. "
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "Unverified default. Insufficient listings to classify hiring difficulty.",
+  "outlook_provisional": true,
+  "run_notes": {
+    "questions_asked": [
+      "Which engineering or professional discipline do you mean (for example, Software Engineer, Data Engineer, or Civil Engineer)?",
+      "Which city or region in Texas should the search focus on, or should it cover the entire region?"
+    ],
+    "answers_received": [
+      "Backend Engineer",
+      "Austin"
+    ],
+    "assumptions": [
+      "Across 50 results so far, 43 postings were excluded by relevance scoring.",
+      "Only 7 relevant unique postings are currently available; additional search broadening is needed.",
+      "Search broadening attempt 1 started.",
+      "Across 100 results so far, 85 postings were excluded by relevance scoring.",
+      "Across 100 results so far, 5 duplicate postings were removed.",
+      "Only 10 relevant unique postings are currently available; additional search broadening is needed.",
+      "Search broadening attempt 2 started.",
+      "Across 150 results so far, 128 postings were excluded by relevance scoring.",
+      "Across 150 results so far, 12 duplicate postings were removed.",
+      "Only 10 relevant unique postings were found after 2 broadening attempts. The market sample is below the configured minimum of 15."
+    ],
+    "search_attempts": 3,
+    "search_exhausted": true,
+    "http_requests_used": 3,
+    "api_postings_fetched": 150,
+    "unique_postings_analyzed": 10,
+    "limitations": [
+      "Synthetic fixture demo. Do not use for market decisions.",
+      "Sparse sample: only 10 unique relevant postings were available.",
+      "Search stopped below the sample target. See the search notes for details."
+    ],
+    "source_counts": {
+      "offline_fixture": {
+        "retrieved": 150,
+        "parsed": 150,
+        "relevant": 22,
+        "unique": 10
+      }
+    },
+    "search_history": [
+      {
+        "attempt": 0,
+        "place": "Austin",
+        "days": 30,
+        "scope": "local",
+        "returned": 50,
+        "calls": 1
+      },
+      {
+        "attempt": 1,
+        "place": "Round Rock",
+        "days": 60,
+        "scope": "nearby",
+        "returned": 50,
+        "calls": 1
+      },
+      {
+        "attempt": 2,
+        "place": "Texas",
+        "days": 90,
+        "scope": "region",
+        "returned": 50,
+        "calls": 1
+      }
+    ],
+    "comparison_sources": {}
+  },
+  "sources": [
+    {
+      "posting_id": "offline-bac-0001",
+      "url": "https://example.com/jobs/offline-0001",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.805651Z"
+    },
+    {
+      "posting_id": "offline-bac-0008",
+      "url": "https://example.com/jobs/offline-0008",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.807098Z"
+    },
+    {
+      "posting_id": "offline-bac-0015",
+      "url": "https://example.com/jobs/offline-0015",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.808444Z"
+    },
+    {
+      "posting_id": "offline-bac-0022",
+      "url": "https://example.com/jobs/offline-0022",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.809843Z"
+    },
+    {
+      "posting_id": "offline-bac-0029",
+      "url": "https://example.com/jobs/offline-0029",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.811258Z"
+    },
+    {
+      "posting_id": "offline-bac-0036",
+      "url": "https://example.com/jobs/offline-0036",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.812831Z"
+    },
+    {
+      "posting_id": "offline-bac-0043",
+      "url": "https://example.com/jobs/offline-0043",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.814189Z"
+    },
+    {
+      "posting_id": "offline-bac-0050",
+      "url": "https://example.com/jobs/offline-0050",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.815555Z"
+    },
+    {
+      "posting_id": "offline-bac-0057",
+      "url": "https://example.com/jobs/offline-0057",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.818106Z"
+    },
+    {
+      "posting_id": "offline-bac-0064",
+      "url": "https://example.com/jobs/offline-0064",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.819478Z"
+    }
+  ]
+}

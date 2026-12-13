@@ -1,0 +1,547 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "Synthetic example. The search identified 10 unique relevant postings for Data Analyst in Bangalore. 4 were posted in the last seven days and 10 disclosed usable full-time pay.",
+  "total_postings": 10,
+  "recent_postings_7d": 4,
+  "top_employers": [
+    {
+      "employer": "Aster Data",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-dat-0005"
+      ]
+    },
+    {
+      "employer": "BluePeak Systems",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-sen-0001"
+      ]
+    },
+    {
+      "employer": "Cloudline Labs",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bus-0004"
+      ]
+    },
+    {
+      "employer": "Meridian Digital",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-rep-0003"
+      ]
+    },
+    {
+      "employer": "Nimbus Solutions",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bus-0007"
+      ]
+    },
+    {
+      "employer": "Northstar Analytics",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-dat-0000"
+      ]
+    },
+    {
+      "employer": "Orion Intelligence",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bus-0009"
+      ]
+    },
+    {
+      "employer": "Pioneer Consulting",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-sen-0006"
+      ]
+    },
+    {
+      "employer": "Summit Software",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-rep-0008"
+      ]
+    },
+    {
+      "employer": "Vertex Technologies",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "offline-bus-0002"
+      ]
+    }
+  ],
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "methodology_note": "P25/P50/P75 are calculated separately over annual advertised salary minimums, midpoints and maximums. Only normalized full-time postings are included. Contractor postings are counted separately. Disclosure includes any explicit positive pay bound, including contracts. Both percentages use all unique relevant postings as the denominator.",
+    "annual_hours_assumption": 2080,
+    "fx_sources": [
+      "ECB euro reference rates"
+    ],
+    "fx_conversion_date_range": "2026-12-11 to 2026-12-11",
+    "min_salary_distribution": {
+      "p25": 600000.0,
+      "median": 750000.0,
+      "p75": 975000.0
+    },
+    "max_salary_distribution": {
+      "p25": 1050000.0,
+      "median": 1275000.0,
+      "p75": 1612500.0
+    },
+    "midpoint_distribution": {
+      "p25": 825000.0,
+      "median": 1012500.0,
+      "p75": 1293750.0
+    },
+    "usable_full_time_count": 10,
+    "usable_full_time_pct": 100.0,
+    "advertised_posting_ids": [
+      "offline-bus-0002",
+      "offline-bus-0004",
+      "offline-bus-0007",
+      "offline-bus-0009",
+      "offline-dat-0000",
+      "offline-dat-0005",
+      "offline-rep-0003",
+      "offline-rep-0008",
+      "offline-sen-0001",
+      "offline-sen-0006"
+    ],
+    "midpoint_median": 1012500.0,
+    "disclosed_count": 10,
+    "excluded_count": 0,
+    "contractor_postings_separated": 0,
+    "total_postings": 10,
+    "disclosure_pct": 100.0,
+    "supporting_posting_ids": [
+      "offline-bus-0002",
+      "offline-bus-0004",
+      "offline-bus-0007",
+      "offline-bus-0009",
+      "offline-dat-0000",
+      "offline-dat-0005",
+      "offline-rep-0003",
+      "offline-rep-0008",
+      "offline-sen-0001",
+      "offline-sen-0006"
+    ]
+  },
+  "top_skills": [
+    {
+      "skill": "SQL",
+      "posting_count": 7,
+      "frequency_pct": 70.0,
+      "supporting_posting_ids": [
+        "offline-bus-0002",
+        "offline-bus-0007",
+        "offline-bus-0009",
+        "offline-dat-0000",
+        "offline-dat-0005",
+        "offline-rep-0003",
+        "offline-rep-0008"
+      ]
+    },
+    {
+      "skill": "Tableau",
+      "posting_count": 7,
+      "frequency_pct": 70.0,
+      "supporting_posting_ids": [
+        "offline-bus-0004",
+        "offline-bus-0009",
+        "offline-dat-0000",
+        "offline-dat-0005",
+        "offline-rep-0008",
+        "offline-sen-0001",
+        "offline-sen-0006"
+      ]
+    },
+    {
+      "skill": "Pandas",
+      "posting_count": 6,
+      "frequency_pct": 60.0,
+      "supporting_posting_ids": [
+        "offline-bus-0002",
+        "offline-bus-0004",
+        "offline-bus-0007",
+        "offline-bus-0009",
+        "offline-dat-0000",
+        "offline-rep-0003"
+      ]
+    },
+    {
+      "skill": "Python",
+      "posting_count": 6,
+      "frequency_pct": 60.0,
+      "supporting_posting_ids": [
+        "offline-bus-0002",
+        "offline-bus-0007",
+        "offline-bus-0009",
+        "offline-dat-0000",
+        "offline-sen-0001",
+        "offline-sen-0006"
+      ]
+    },
+    {
+      "skill": "Power BI",
+      "posting_count": 5,
+      "frequency_pct": 50.0,
+      "supporting_posting_ids": [
+        "offline-bus-0004",
+        "offline-dat-0005",
+        "offline-rep-0003",
+        "offline-rep-0008",
+        "offline-sen-0001"
+      ]
+    },
+    {
+      "skill": "ETL",
+      "posting_count": 4,
+      "frequency_pct": 40.0,
+      "supporting_posting_ids": [
+        "offline-bus-0004",
+        "offline-bus-0009",
+        "offline-rep-0003",
+        "offline-sen-0001"
+      ]
+    },
+    {
+      "skill": "Excel",
+      "posting_count": 4,
+      "frequency_pct": 40.0,
+      "supporting_posting_ids": [
+        "offline-bus-0007",
+        "offline-dat-0005",
+        "offline-sen-0001",
+        "offline-sen-0006"
+      ]
+    },
+    {
+      "skill": "PostgreSQL",
+      "posting_count": 4,
+      "frequency_pct": 40.0,
+      "supporting_posting_ids": [
+        "offline-bus-0002",
+        "offline-bus-0007",
+        "offline-dat-0000",
+        "offline-rep-0008"
+      ]
+    },
+    {
+      "skill": "Statistics",
+      "posting_count": 4,
+      "frequency_pct": 40.0,
+      "supporting_posting_ids": [
+        "offline-dat-0005",
+        "offline-rep-0003",
+        "offline-rep-0008",
+        "offline-sen-0006"
+      ]
+    },
+    {
+      "skill": "Data Visualization",
+      "posting_count": 3,
+      "frequency_pct": 30.0,
+      "supporting_posting_ids": [
+        "offline-bus-0002",
+        "offline-bus-0004",
+        "offline-sen-0006"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "claim": "The search identified 10 unique relevant job postings in the collected market sample.",
+      "confidence": "Medium",
+      "supporting_posting_count": 10,
+      "evidence": [
+        {
+          "posting_id": "offline-dat-0000",
+          "url": "https://example.com/jobs/offline-0000",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.589434Z"
+        },
+        {
+          "posting_id": "offline-sen-0001",
+          "url": "https://example.com/jobs/offline-0001",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.589753Z"
+        },
+        {
+          "posting_id": "offline-bus-0002",
+          "url": "https://example.com/jobs/offline-0002",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.589979Z"
+        },
+        {
+          "posting_id": "offline-rep-0003",
+          "url": "https://example.com/jobs/offline-0003",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.590186Z"
+        },
+        {
+          "posting_id": "offline-bus-0004",
+          "url": "https://example.com/jobs/offline-0004",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.590385Z"
+        }
+      ],
+      "caveat": "This is a collected job-posting sample, not a complete census of hiring demand."
+    },
+    {
+      "claim": "10 of 10 postings supplied comparable full-time pay. The median annual midpoint was INR 1,012,500.",
+      "confidence": "Medium",
+      "supporting_posting_count": 10,
+      "evidence": [
+        {
+          "posting_id": "offline-dat-0000",
+          "url": "https://example.com/jobs/offline-0000",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.589434Z"
+        },
+        {
+          "posting_id": "offline-sen-0001",
+          "url": "https://example.com/jobs/offline-0001",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.589753Z"
+        },
+        {
+          "posting_id": "offline-bus-0002",
+          "url": "https://example.com/jobs/offline-0002",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.589979Z"
+        },
+        {
+          "posting_id": "offline-rep-0003",
+          "url": "https://example.com/jobs/offline-0003",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.590186Z"
+        },
+        {
+          "posting_id": "offline-bus-0004",
+          "url": "https://example.com/jobs/offline-0004",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.590385Z"
+        }
+      ],
+      "caveat": "Employers that publish pay may differ from those that omit it."
+    },
+    {
+      "claim": "SQL appears in 7 of 10 relevant postings.",
+      "confidence": "Low",
+      "supporting_posting_count": 7,
+      "evidence": [
+        {
+          "posting_id": "offline-bus-0002",
+          "url": "https://example.com/jobs/offline-0002",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.589979Z"
+        },
+        {
+          "posting_id": "offline-bus-0007",
+          "url": "https://example.com/jobs/offline-0007",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.590996Z"
+        },
+        {
+          "posting_id": "offline-bus-0009",
+          "url": "https://example.com/jobs/offline-0009",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.591424Z"
+        },
+        {
+          "posting_id": "offline-dat-0000",
+          "url": "https://example.com/jobs/offline-0000",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.589434Z"
+        },
+        {
+          "posting_id": "offline-dat-0005",
+          "url": "https://example.com/jobs/offline-0005",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.590591Z"
+        }
+      ],
+      "caveat": "A skill mention may describe a preference or the wider team."
+    },
+    {
+      "claim": "Tableau appears in 7 of 10 relevant postings.",
+      "confidence": "Low",
+      "supporting_posting_count": 7,
+      "evidence": [
+        {
+          "posting_id": "offline-bus-0004",
+          "url": "https://example.com/jobs/offline-0004",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.590385Z"
+        },
+        {
+          "posting_id": "offline-bus-0009",
+          "url": "https://example.com/jobs/offline-0009",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.591424Z"
+        },
+        {
+          "posting_id": "offline-dat-0000",
+          "url": "https://example.com/jobs/offline-0000",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.589434Z"
+        },
+        {
+          "posting_id": "offline-dat-0005",
+          "url": "https://example.com/jobs/offline-0005",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.590591Z"
+        },
+        {
+          "posting_id": "offline-rep-0008",
+          "url": "https://example.com/jobs/offline-0008",
+          "source": "offline_fixture",
+          "observed_at": "2026-12-13T19:29:18.591219Z"
+        }
+      ],
+      "caveat": "A skill mention may describe a preference or the wider team."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "suggested_salary_band": "INR 750,000 to 1,275,000 annually (median advertised bounds)",
+    "recommended_skills": [
+      "SQL",
+      "Tableau",
+      "Pandas",
+      "Python",
+      "Power BI"
+    ],
+    "rationale": "Recommendations are based on the skills observed in the analyzed postings. "
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "Unverified default. Insufficient listings to classify hiring difficulty.",
+  "outlook_provisional": true,
+  "run_notes": {
+    "questions_asked": [],
+    "answers_received": [],
+    "assumptions": [
+      "Across 50 results so far, 40 duplicate postings were removed.",
+      "Only 10 relevant unique postings are currently available; additional search broadening is needed.",
+      "Search broadening attempt 1 started.",
+      "Across 100 results so far, 90 duplicate postings were removed.",
+      "Search broadening attempt 2 started.",
+      "Across 150 results so far, 140 duplicate postings were removed.",
+      "Only 10 relevant unique postings were found after 2 broadening attempts. The market sample is below the configured minimum of 15."
+    ],
+    "search_attempts": 3,
+    "search_exhausted": true,
+    "http_requests_used": 3,
+    "api_postings_fetched": 150,
+    "unique_postings_analyzed": 10,
+    "limitations": [
+      "Synthetic fixture demo. Do not use for market decisions.",
+      "Sparse sample: only 10 unique relevant postings were available.",
+      "Search stopped below the sample target. See the search notes for details."
+    ],
+    "source_counts": {
+      "offline_fixture": {
+        "retrieved": 150,
+        "parsed": 150,
+        "relevant": 150,
+        "unique": 10
+      }
+    },
+    "search_history": [
+      {
+        "attempt": 0,
+        "place": "Bangalore",
+        "days": 30,
+        "scope": "local",
+        "returned": 50,
+        "calls": 1
+      },
+      {
+        "attempt": 1,
+        "place": "Whitefield",
+        "days": 60,
+        "scope": "nearby",
+        "returned": 50,
+        "calls": 1
+      },
+      {
+        "attempt": 2,
+        "place": "Karnataka",
+        "days": 90,
+        "scope": "region",
+        "returned": 50,
+        "calls": 1
+      }
+    ],
+    "comparison_sources": {}
+  },
+  "sources": [
+    {
+      "posting_id": "offline-dat-0000",
+      "url": "https://example.com/jobs/offline-0000",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.589434Z"
+    },
+    {
+      "posting_id": "offline-sen-0001",
+      "url": "https://example.com/jobs/offline-0001",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.589753Z"
+    },
+    {
+      "posting_id": "offline-bus-0002",
+      "url": "https://example.com/jobs/offline-0002",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.589979Z"
+    },
+    {
+      "posting_id": "offline-rep-0003",
+      "url": "https://example.com/jobs/offline-0003",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.590186Z"
+    },
+    {
+      "posting_id": "offline-bus-0004",
+      "url": "https://example.com/jobs/offline-0004",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.590385Z"
+    },
+    {
+      "posting_id": "offline-dat-0005",
+      "url": "https://example.com/jobs/offline-0005",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.590591Z"
+    },
+    {
+      "posting_id": "offline-sen-0006",
+      "url": "https://example.com/jobs/offline-0006",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.590781Z"
+    },
+    {
+      "posting_id": "offline-bus-0007",
+      "url": "https://example.com/jobs/offline-0007",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.590996Z"
+    },
+    {
+      "posting_id": "offline-rep-0008",
+      "url": "https://example.com/jobs/offline-0008",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.591219Z"
+    },
+    {
+      "posting_id": "offline-bus-0009",
+      "url": "https://example.com/jobs/offline-0009",
+      "source": "offline_fixture",
+      "observed_at": "2026-12-13T19:29:18.591424Z"
+    }
+  ]
+}

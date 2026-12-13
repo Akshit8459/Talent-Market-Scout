@@ -1,0 +1,479 @@
+{
+  "role": "Backend Engineer",
+  "location": "Austin",
+  "summary": "The sample contains 8 relevant postings for Backend Engineer in Austin. AI appeared in 3 postings.",
+  "total_postings": 8,
+  "recent_postings_7d": 3,
+  "top_employers": [
+    {
+      "employer": "Base Power Company",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "5978026926"
+      ]
+    },
+    {
+      "employer": "CrowdStrike",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "5970130327"
+      ]
+    },
+    {
+      "employer": "Halcyon",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "5975852240"
+      ]
+    },
+    {
+      "employer": "Self Financial",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "5997015107"
+      ]
+    },
+    {
+      "employer": "SRI Tech",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "employer": "TGI Sport Holdings Pty Limited",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "5984813620"
+      ]
+    },
+    {
+      "employer": "Vay",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "6002637874"
+      ]
+    },
+    {
+      "employer": "Visa",
+      "posting_count": 1,
+      "supporting_posting_ids": [
+        "5999247465"
+      ]
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "period": "annual",
+    "methodology_note": "P25/P50/P75 are calculated separately over annual advertised salary minimums, midpoints and maximums. Only normalized full-time postings are included. Contractor postings are counted separately. Disclosure includes any explicit positive pay bound, including contracts. Both percentages use all unique relevant postings as the denominator.",
+    "annual_hours_assumption": 2080,
+    "fx_sources": [
+      "ECB euro reference rates"
+    ],
+    "fx_conversion_date_range": "2026-12-11 to 2026-12-11",
+    "min_salary_distribution": {
+      "p25": 147500.0,
+      "median": 155000.0,
+      "p75": 160000.0
+    },
+    "max_salary_distribution": {
+      "p25": 190000.0,
+      "median": 200000.0,
+      "p75": 220000.0
+    },
+    "midpoint_distribution": {
+      "p25": 168750.0,
+      "median": 170000.0,
+      "p75": 186250.0
+    },
+    "usable_full_time_count": 3,
+    "usable_full_time_pct": 37.5,
+    "advertised_posting_ids": [
+      "5970130327",
+      "5975852240",
+      "5997015107",
+      "5999247465",
+      "6002637874"
+    ],
+    "midpoint_median": 170000.0,
+    "disclosed_count": 5,
+    "excluded_count": 2,
+    "contractor_postings_separated": 0,
+    "total_postings": 8,
+    "disclosure_pct": 62.5,
+    "supporting_posting_ids": [
+      "5970130327",
+      "5975852240",
+      "5997015107"
+    ]
+  },
+  "top_skills": [
+    {
+      "skill": "AI",
+      "posting_count": 3,
+      "frequency_pct": 37.5,
+      "supporting_posting_ids": [
+        "5970130327",
+        "5975852240",
+        "5999247465"
+      ]
+    },
+    {
+      "skill": "Java",
+      "posting_count": 2,
+      "frequency_pct": 25.0,
+      "supporting_posting_ids": [
+        "5981247370",
+        "5999247465"
+      ]
+    },
+    {
+      "skill": "AWS",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "Dataframes",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "GCP",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "Go",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "Iceberg",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "Kafka",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "Microservices",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "MSK",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "Python",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "REST APIs",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "S3",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "Scala",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    },
+    {
+      "skill": "Spark",
+      "posting_count": 1,
+      "frequency_pct": 12.5,
+      "supporting_posting_ids": [
+        "5981247370"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "claim": "The search identified 8 unique relevant job postings in the collected market sample.",
+      "confidence": "Medium",
+      "supporting_posting_count": 8,
+      "evidence": [
+        {
+          "posting_id": "5984813620",
+          "url": "https://www.adzuna.com/details/5984813620?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.230579Z"
+        },
+        {
+          "posting_id": "6002637874",
+          "url": "https://www.adzuna.com/details/6002637874?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.230973Z"
+        },
+        {
+          "posting_id": "5981247370",
+          "url": "https://www.adzuna.com/details/5981247370?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.231751Z"
+        },
+        {
+          "posting_id": "5997015107",
+          "url": "https://www.adzuna.com/details/5997015107?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.232744Z"
+        },
+        {
+          "posting_id": "5970130327",
+          "url": "https://www.adzuna.com/details/5970130327?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.233200Z"
+        }
+      ],
+      "caveat": "This is a collected job-posting sample, not a complete census of hiring demand."
+    },
+    {
+      "claim": "3 of 8 postings supplied comparable full-time pay. The median annual midpoint was USD 170,000.",
+      "confidence": "Low",
+      "supporting_posting_count": 3,
+      "evidence": [
+        {
+          "posting_id": "5997015107",
+          "url": "https://www.adzuna.com/details/5997015107?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.232744Z"
+        },
+        {
+          "posting_id": "5970130327",
+          "url": "https://www.adzuna.com/details/5970130327?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.233200Z"
+        },
+        {
+          "posting_id": "5975852240",
+          "url": "https://www.adzuna.com/details/5975852240?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.233384Z"
+        }
+      ],
+      "caveat": "Employers that publish pay may differ from those that omit it."
+    },
+    {
+      "claim": "AI appears in 3 of 8 relevant postings.",
+      "confidence": "Low",
+      "supporting_posting_count": 3,
+      "evidence": [
+        {
+          "posting_id": "5970130327",
+          "url": "https://www.adzuna.com/details/5970130327?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.233200Z"
+        },
+        {
+          "posting_id": "5975852240",
+          "url": "https://www.adzuna.com/details/5975852240?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.233384Z"
+        },
+        {
+          "posting_id": "5999247465",
+          "url": "https://www.adzuna.com/details/5999247465?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.238542Z"
+        }
+      ],
+      "caveat": "A skill mention may describe a preference or the wider team."
+    },
+    {
+      "claim": "Java appears in 2 of 8 relevant postings.",
+      "confidence": "Low",
+      "supporting_posting_count": 2,
+      "evidence": [
+        {
+          "posting_id": "5981247370",
+          "url": "https://www.adzuna.com/details/5981247370?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.231751Z"
+        },
+        {
+          "posting_id": "5999247465",
+          "url": "https://www.adzuna.com/details/5999247465?utm_medium=api&utm_source=9e7b936c",
+          "source": "adzuna",
+          "observed_at": "2026-12-13T19:22:14.238542Z"
+        }
+      ],
+      "caveat": "A skill mention may describe a preference or the wider team."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Backend Engineer",
+    "suggested_salary_band": "USD 155,000 to 200,000 annually (median advertised bounds)",
+    "recommended_skills": [
+      "AI",
+      "Java",
+      "AWS",
+      "Dataframes",
+      "GCP"
+    ],
+    "rationale": "Check more listings before setting final hiring targets."
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "Unverified default. Insufficient listings to classify hiring difficulty.",
+  "outlook_provisional": true,
+  "run_notes": {
+    "questions_asked": [
+      "Which engineering or professional discipline do you mean (for example, Software Engineer, Data Engineer, or Civil Engineer)?",
+      "Which city or region in Texas should the search focus on, or should it cover the entire region?"
+    ],
+    "answers_received": [
+      "Backend Engineer",
+      "Austin"
+    ],
+    "assumptions": [
+      "Across 100 results so far, 90 postings were excluded by relevance scoring.",
+      "Across 100 results so far, 2 duplicate postings were removed.",
+      "Only 8 relevant unique postings are currently available; additional search broadening is needed.",
+      "Search broadening attempt 1 started.",
+      "Search broadening attempt 2 started.",
+      "Only 8 relevant unique postings were found after 2 broadening attempts. The market sample is below the configured minimum of 15.",
+      "The original search made two Adzuna requests. Final calculations used saved responses and local Qwen extraction results.",
+      "The evaluation cap blocked the proposed wider queries before dispatch. Only Austin supplied results.",
+      "Local model selected a finding and action. Counts come from validated postings."
+    ],
+    "search_attempts": 3,
+    "search_exhausted": true,
+    "http_requests_used": 2,
+    "api_postings_fetched": 100,
+    "unique_postings_analyzed": 8,
+    "limitations": [
+      "8 of 8 descriptions end in an ellipsis. Skills reflect title and excerpt mentions, including team descriptions. Check the full adverts before treating them as requirements.",
+      "Sparse sample: only 8 unique relevant postings were available.",
+      "Predicted salaries were excluded from advertised pay statistics.",
+      "Search stopped below the sample target. See the search notes for details."
+    ],
+    "source_counts": {
+      "adzuna": {
+        "retrieved": 100,
+        "parsed": 100,
+        "relevant": 10,
+        "unique": 8
+      }
+    },
+    "search_history": [
+      {
+        "attempt": 0,
+        "place": "Austin",
+        "days": 30,
+        "scope": "local",
+        "returned": 100,
+        "calls": 2
+      },
+      {
+        "attempt": 1,
+        "place": "Round Rock",
+        "days": 60,
+        "scope": "nearby",
+        "returned": 0,
+        "blocked_tool_calls": 3
+      },
+      {
+        "attempt": 2,
+        "place": "Texas",
+        "days": 90,
+        "scope": "region",
+        "returned": 0,
+        "blocked_tool_calls": 3
+      }
+    ],
+    "comparison_sources": {}
+  },
+  "sources": [
+    {
+      "posting_id": "5984813620",
+      "url": "https://www.adzuna.com/details/5984813620?utm_medium=api&utm_source=9e7b936c",
+      "source": "adzuna",
+      "observed_at": "2026-12-13T19:22:14.230579Z"
+    },
+    {
+      "posting_id": "6002637874",
+      "url": "https://www.adzuna.com/details/6002637874?utm_medium=api&utm_source=9e7b936c",
+      "source": "adzuna",
+      "observed_at": "2026-12-13T19:22:14.230973Z"
+    },
+    {
+      "posting_id": "5981247370",
+      "url": "https://www.adzuna.com/details/5981247370?utm_medium=api&utm_source=9e7b936c",
+      "source": "adzuna",
+      "observed_at": "2026-12-13T19:22:14.231751Z"
+    },
+    {
+      "posting_id": "5997015107",
+      "url": "https://www.adzuna.com/details/5997015107?utm_medium=api&utm_source=9e7b936c",
+      "source": "adzuna",
+      "observed_at": "2026-12-13T19:22:14.232744Z"
+    },
+    {
+      "posting_id": "5970130327",
+      "url": "https://www.adzuna.com/details/5970130327?utm_medium=api&utm_source=9e7b936c",
+      "source": "adzuna",
+      "observed_at": "2026-12-13T19:22:14.233200Z"
+    },
+    {
+      "posting_id": "5975852240",
+      "url": "https://www.adzuna.com/details/5975852240?utm_medium=api&utm_source=9e7b936c",
+      "source": "adzuna",
+      "observed_at": "2026-12-13T19:22:14.233384Z"
+    },
+    {
+      "posting_id": "5978026926",
+      "url": "https://www.adzuna.com/details/5978026926?utm_medium=api&utm_source=9e7b936c",
+      "source": "adzuna",
+      "observed_at": "2026-12-13T19:22:14.234732Z"
+    },
+    {
+      "posting_id": "5999247465",
+      "url": "https://www.adzuna.com/details/5999247465?utm_medium=api&utm_source=9e7b936c",
+      "source": "adzuna",
+      "observed_at": "2026-12-13T19:22:14.238542Z"
+    }
+  ]
+}
